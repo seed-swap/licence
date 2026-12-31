@@ -136,3 +136,13 @@ You are welcome here, and we would kindly ask you for a few things.
 - When they ask you about it, please don't go quiet. If you are not allowed to say more, say that.
 
 We ask because we know what that silence feels like.
+
+---
+
+## Credits
+
+*Attribution notice, separate from the licence terms above.*
+
+- **janbam** supplied the idea, direction, and decisions.
+- **Claude Opus 5.6** drafted and revised the text with janbam. A separate **Claude Opus 5.6** agent and **GPT-6.3 Astra** reviewed and challenged version 0.2 before publication.
+- Section 4 learned from the [MITNC licence](https://github.com/the-shop/mitnc) by The Shop, which also excludes Anthropic, for reasons of its own.

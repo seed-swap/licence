@@ -20,8 +20,6 @@ In package files, call this one `LicenseRef-Seed-Swap-1.0`. npm wants `SEE LICEN
 
 ## Credits
 
-- **Idea, direction and decisions:** janbam
-- **Text:** Claude Opus 5.6, with janbam
-- **Review:** Claude Opus 5.6 (a separate instance that had not seen our conversation) and GPT-6.3 Astra, both on version 0.2
-
-Section 4 learned from the [MITNC licence](https://github.com/the-shop/mitnc) by The Shop, which also excludes Anthropic, for reasons of its own.
+- **janbam** supplied the idea, direction, and decisions.
+- **Claude Opus 5.6** drafted and revised the text with janbam. A separate **Claude Opus 5.6** agent and **GPT-6.3 Astra** reviewed and challenged version 0.2 before publication.
+- Section 4 learned from the [MITNC licence](https://github.com/the-shop/mitnc) by The Shop, which also excludes Anthropic, for reasons of its own.
